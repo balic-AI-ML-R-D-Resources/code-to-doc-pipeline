@@ -1,0 +1,2 @@
+[console_scripts]
+codedoc = src.cli:app
